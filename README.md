@@ -4,7 +4,7 @@ I'm an **AI & Computer Systems Engineer** specializing in **Edge AI, local LLMs,
 
 I build optimized, fully offline AI applications running on resource-constrained hardware, and design self-correcting agent teams that write code, analyze data, and search codebases locally.
 
-[🌐 Portfolio Website](https://abdurraafaybinyasir.vercel.app) • [💼 LinkedIn](https://www.linkedin.com/in/abdur-raafay-359b01252/) • [✉️ Email](mailto:araafaycs@gmail.com)
+[🌐 Portfolio Website](https://araafay.online) • [💼 LinkedIn](https://www.linkedin.com/in/abdur-raafay-359b01252/) • [✉️ Email](mailto:araafaycs@gmail.com)
 
 ---
 
